@@ -223,7 +223,7 @@ class GrimDawnRules:
             "Legacy of War":                                    lambda state: state.can_reach_location("Old Wounds",self.player),
             "Vok Bloodspill":                                   lambda state: state.can_reach_location("Old Wounds",self.player),
             "Warlord Gradda Ironeye":                           lambda state: state.can_reach_location("Old Wounds",self.player),
-            "Fulminated Wood":                                  lambda state: state.can_reach_location("Skirig's Warning",self.player),
+            "Fulminated Wood":                                  lambda state: state.can_reach_region("Voldur River",self.player),
 
         }
 

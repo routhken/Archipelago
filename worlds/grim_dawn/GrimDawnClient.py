@@ -23,9 +23,9 @@ import zipfile
 DEBUG = False
 GAMENAME = "Grim Dawn"
 ITEMS_HANDLING = 0b000
-minimumSupportedVersion = 3.0
-apworldVersion = "0.5.0"
-supportedAPworldVersions = ("0.4.0","0.4.1","0.4.2","0.5.0")
+minimumSupportedVersion = 3.1
+apworldVersion = "0.5.1"
+supportedAPworldVersions = ("0.4.0","0.4.1","0.4.2","0.5.0","0.5.1")
 hasGrimDawn = True
 hasMod = True
 hasArzedit = True
@@ -856,7 +856,7 @@ class ProxyGameContext(CommonContext):
                             # Make sure there is no archipelago mod first
                             if os.path.isfile(os.path.join(installPath,"mods","archipelago","resources","Conversations.arc")):
                                 shutil.rmtree(os.path.join(installPath,"mods","archipelago"))
-                            url_GrimDawnMod = "https://github.com/routhken/Archipelago/releases/download/mod_3.0/archipelago.zip"
+                            url_GrimDawnMod = "https://github.com/routhken/Archipelago/releases/download/mod_3.1/archipelago.zip"
                             filename, header = urllib.request.urlretrieve(url_GrimDawnMod, filename=os.path.join(installPath,"mods","archipelago.zip"))
                             logger.info("Download response: " + str(filename))
                             with open(logPath, "a") as f:

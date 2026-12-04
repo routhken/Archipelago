@@ -392,3 +392,23 @@ class TestFuzz13(GrimDawnTestBase):
                 "world": "false",
                 "force": "true",
     }
+
+class TestFulminatedWood(GrimDawnTestBase):
+    options = {
+        "progression_balancing": 0,
+        "accessibility": "full",
+        "goal": "beat_loghorrean",
+        "max_emblems": 93,
+        "required_emblems": 29,
+        "forbidden_dungeons": 'false',
+        "one_shot": 'false',
+        "secret_chest": 'false',
+        "devotion_shrine": 'false',
+        "lore": 'false',
+        "block_flooded_passage": 'true',
+        "progressive_progression": 'true',
+        "faction": 'true',
+        "dlc_aom": 'false',
+        "dlc_fg": 'false',
+        "dlc_foa": 'true',
+    }
